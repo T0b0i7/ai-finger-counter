@@ -1,0 +1,9 @@
+AI Finger Counter includes the MediaPipe Hand Landmarker Full model.
+
+Model source:
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full
+
+The model is licensed under the Apache License, Version 2.0. A copy is
+included in LICENSES/Apache-2.0.txt. The model checksum recorded by the
+project is:
+fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
