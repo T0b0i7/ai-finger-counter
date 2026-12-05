@@ -1,5 +1,14 @@
 # AI Finger Counter
 
+## Démonstration vidéo
+
+<video controls width="720">
+  <source src="https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4" type="video/mp4">
+  Votre navigateur ne prend pas en charge la lecture vidéo.
+</video>
+
+[Télécharger la vidéo MP4](https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4).
+
 ## Guide débutant : comprendre le projet
 
 Ce README explique le projet dans un ordre simple. Les termes techniques sont
