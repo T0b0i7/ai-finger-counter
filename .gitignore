@@ -9,3 +9,4 @@ dist/
 !.env.example
 *.py[cod]
 models/*.task
+/assets/video demo.mp4

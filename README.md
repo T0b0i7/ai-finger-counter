@@ -2,12 +2,9 @@
 
 ## Démonstration vidéo
 
-<video controls width="720">
-  <source src="https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4" type="video/mp4">
-  Votre navigateur ne prend pas en charge la lecture vidéo.
-</video>
+[![Aperçu animé de la détection des doigts](assets/demo-preview.gif)](https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4)
 
-[Télécharger la vidéo MP4](https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4).
+[Regarder ou télécharger la vidéo complète (MP4)](https://github.com/T0b0i7/ai-finger-counter/releases/download/v1.0.0/video%20demo.mp4).
 
 ## Guide débutant : comprendre le projet
 
